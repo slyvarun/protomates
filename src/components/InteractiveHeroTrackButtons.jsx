@@ -6,7 +6,7 @@ const TRACKS = [
     trackNum: '01',
     role: 'Students',
     badge: 'Capstones & Degrees',
-    subtitle: 'Flawless hardware + viva defense',
+    subtitle: 'Mini & major projects, hardware + viva defense',
     accent: '#012A2D'
   },
   {

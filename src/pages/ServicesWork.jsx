@@ -178,13 +178,13 @@ export default function ServicesWork({ onNavigate, scrollToSection }) {
             >
               <div>
                 <div style={{ color: '#012A2D', fontFamily: 'var(--font-mono)', fontSize: '0.75rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', marginBottom: '12px' }}>
-                  Student Track • B.Tech / M.Tech / Diploma Capstones
+                  Student Track • Mini Projects &amp; Major Projects (B.Tech / M.Tech / Diploma)
                 </div>
                 <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '2.2rem', fontWeight: 800, color: '#012A2D', marginBottom: '16px', lineHeight: 1.2 }}>
-                  Full Academic Project Undertakings &amp; Documentation
+                  Turnkey Mini &amp; Major Projects, Prototyping &amp; Thesis Documentation
                 </h3>
                 <p style={{ color: '#435355', fontSize: '0.96rem', lineHeight: 1.8, marginBottom: '24px' }}>
-                  We handle the complete project lifecycle from base paper selection to final viva defense. We build 100% working hardware and author an extensive university-compliant thesis so you achieve the highest grades without stress.
+                  We handle the complete project lifecycle from base paper selection to final viva defense. We build 100% functional physical hardware prototypes, provide complete source code and schematics, and author extensive university-compliant thesis reports so you achieve the highest grades without stress.
                 </p>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                   {[
@@ -255,13 +255,13 @@ export default function ServicesWork({ onNavigate, scrollToSection }) {
             >
               <div>
                 <div style={{ color: '#435355', fontFamily: 'var(--font-mono)', fontSize: '0.75rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', marginBottom: '12px' }}>
-                  Scholar Track • PhD Candidates &amp; Scientific Researchers
+                  Scholar Track • Research Paper Writing &amp; PhD Thesis Documentation
                 </div>
                 <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '2.2rem', fontWeight: 800, color: '#090d16', marginBottom: '16px', lineHeight: 1.2 }}>
-                  High-Rigor Scientific Simulations &amp; Scopus/SCI Papers
+                  Research Paper Writing, Thesis Support &amp; Scopus/SCI Publication
                 </h3>
                 <p style={{ color: '#475569', fontSize: '0.96rem', lineHeight: 1.8, marginBottom: '24px' }}>
-                  We collaborate with doctoral fellows and academic researchers to develop physical testbeds, numerical simulations (MATLAB, Simulink, ANSYS, ROS2), and camera-ready LaTeX manuscripts suitable for top-tier journal submission.
+                  We collaborate with doctoral scholars and postgraduate researchers to develop physical experimental testbeds, numerical simulations (MATLAB, Simulink, ANSYS, ROS2), comprehensive thesis writing, and camera-ready LaTeX manuscripts formatted for IEEE, Springer, Elsevier, and Scopus/SCI journals.
                 </p>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                   {[

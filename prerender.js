@@ -86,13 +86,22 @@ async function runPrerender() {
       )
     }
 
+    // Ensure permanent, unhashed Google-compliant root URLs for favicons across all routes
+    html = html
+      .replace(/href="[^"]*favicon-48x48[^"]*\.png[^"]*"/gi, 'href="/favicon-48x48.png"')
+      .replace(/href="[^"]*favicon-96x96[^"]*\.png[^"]*"/gi, 'href="/favicon-96x96.png"')
+      .replace(/href="[^"]*favicon-144x144[^"]*\.png[^"]*"/gi, 'href="/favicon-144x144.png"')
+      .replace(/href="[^"]*favicon-192x192[^"]*\.png[^"]*"/gi, 'href="/favicon-192x192.png"')
+      .replace(/href="[^"]*apple-touch-icon[^"]*\.png[^"]*"/gi, 'href="/apple-touch-icon.png"')
+      .replace(/href="[^"]*favicon[^"]*\.ico[^"]*"/gi, 'href="/favicon.ico"')
+      .replace(/href="[^"]*favicon[^"]*\.svg[^"]*"/gi, 'href="/favicon.svg"')
+
     // For nested routes (e.g. /about, /services, /contact):
     // Adjust relative asset links so they resolve cleanly from 1 directory depth
     if (!isRoot) {
       html = html
         .replace(/src="\.\/assets\//g, 'src="../assets/')
         .replace(/href="\.\/assets\//g, 'href="../assets/')
-        .replace(/href="\.\/favicon/g, 'href="../favicon')
         .replace(/href="\.\/"/g, 'href="../"')
     }
 
@@ -139,13 +148,12 @@ async function runPrerender() {
   const out404 = path.resolve(distDir, '404.html')
   fs.writeFileSync(out404, html404, 'utf-8')
   fs.writeFileSync(path.resolve(__dirname, '404.html'), html404, 'utf-8')
-  if (fs.existsSync(docsDir)) {
-    fs.writeFileSync(path.resolve(docsDir, '404.html'), html404, 'utf-8')
-    if (fs.existsSync(path.resolve(distDir, 'sitemap.xml'))) {
-      fs.copyFileSync(path.resolve(distDir, 'sitemap.xml'), path.resolve(docsDir, 'sitemap.xml'))
-    }
-    if (fs.existsSync(path.resolve(distDir, 'robots.txt'))) {
-      fs.copyFileSync(path.resolve(distDir, 'robots.txt'), path.resolve(docsDir, 'robots.txt'))
+  // Sync all public static files (favicons, CNAME, sitemap, robots) to root and docs/
+  const publicDir = path.resolve(__dirname, 'public')
+  if (fs.existsSync(publicDir)) {
+    fs.cpSync(publicDir, __dirname, { recursive: true, filter: (src) => !src.endsWith('404.html') })
+    if (fs.existsSync(docsDir)) {
+      fs.cpSync(publicDir, docsDir, { recursive: true, filter: (src) => !src.endsWith('404.html') })
     }
   }
 

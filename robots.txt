@@ -1,4 +1,4 @@
-# robots.txt for FSK Prototyping Services (https://fskps.tech/)
+﻿# robots.txt for FSK Prototyping Services (https://www.fskps.tech/)
 # Allow all search engines and AI search crawlers for maximum visibility
 
 User-agent: *
@@ -37,6 +37,6 @@ User-agent: Google-Extended
 Allow: /
 
 # Sitemaps & Machine-Readable Guides
-Sitemap: https://fskps.tech/sitemap.xml
-# LLMs guide: https://fskps.tech/llms.txt
-# Extended LLMs guide: https://fskps.tech/llms-full.txt
+Sitemap: https://www.fskps.tech/sitemap.xml
+# LLMs guide: https://www.fskps.tech/llms.txt
+# Extended LLMs guide: https://www.fskps.tech/llms-full.txt

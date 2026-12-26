@@ -1,15 +1,15 @@
-# FSK Prototyping Services — Extended Guide
+﻿# FSK Prototyping Services — Extended Guide
 
-> FSK Prototyping Services (https://fskps.tech/) is an integrated R&D engineering laboratory offering paid hardware prototyping services, academic project building (mini projects and major projects), research paper writing, and thesis writing for students, doctoral scholars, and startup founders.
+> FSK Prototyping Services (https://www.fskps.tech/) is an integrated R&D engineering laboratory offering paid hardware prototyping services, academic project building (mini projects and major projects), research paper writing, and thesis writing for students, doctoral scholars, and startup founders.
 
 ## Official Links
 
-- Home: https://fskps.tech/
-- About Us: https://fskps.tech/about/
-- Services & Proven Work: https://fskps.tech/services/
-- Contact & Project Intake: https://fskps.tech/contact/
-- Sitemap: https://fskps.tech/sitemap.xml
-- Concise guide: https://fskps.tech/llms.txt
+- Home: https://www.fskps.tech/
+- About Us: https://www.fskps.tech/about/
+- Services & Proven Work: https://www.fskps.tech/services/
+- Contact & Project Intake: https://www.fskps.tech/contact/
+- Sitemap: https://www.fskps.tech/sitemap.xml
+- Concise guide: https://www.fskps.tech/llms.txt
 
 ## 1. Prototyping Services & Custom Hardware Building
 
@@ -50,7 +50,7 @@ Yes. We build working mini projects and final-year major projects for engineerin
 Yes. Our postgraduate researchers assist with original research paper writing, PhD/master's thesis writing, LaTeX formatting, simulations, and Scopus/SCI journal submission preparation.
 
 ### How fast is your review and quote process?
-Submit your project topic, base paper, thesis scope, or MVP requirements via https://fskps.tech/contact/ or email consultant.fsk@gmail.com to receive a feasibility review and fixed BOM quote in under 2 hours.
+Submit your project topic, base paper, thesis scope, or MVP requirements via https://www.fskps.tech/contact/ or email consultant.fsk@gmail.com to receive a feasibility review and fixed BOM quote in under 2 hours.
 
 ## Contact
 

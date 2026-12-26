@@ -152,6 +152,9 @@ async function runPrerender() {
   const out404 = path.resolve(distDir, '404.html')
   fs.writeFileSync(out404, html404, 'utf-8')
   fs.writeFileSync(path.resolve(__dirname, '404.html'), html404, 'utf-8')
+  if (fs.existsSync(docsDir)) {
+    fs.writeFileSync(path.resolve(docsDir, '404.html'), html404, 'utf-8')
+  }
   // Sync all public static files (favicons, CNAME, sitemap, robots) to root and docs/
   const publicDir = path.resolve(__dirname, 'public')
   if (fs.existsSync(publicDir)) {

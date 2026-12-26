@@ -6,29 +6,29 @@ export const routes = [
   {
     path: '/',
     pageId: 'home',
-    title: 'FSK Prototyping Services | Hardware Prototypes, Mini & Major Projects, Research Papers',
-    desc: 'FSK provides paid turnkey hardware prototyping services, working mini projects & major projects, custom PCBs, and publication-ready thesis & research paper writing for students, scholars, and startups.',
+    title: 'FSK Prototyping | Hardware, Projects & Research Papers',
+    desc: 'Paid hardware prototyping services, mini & major projects, custom PCBs, and thesis & research paper writing for students, scholars, and startups.',
     canonical: 'https://fskps.tech/'
   },
   {
     path: '/about',
     pageId: 'about',
-    title: 'About FSK Prototyping Services | R&D Lab for Projects & Research',
-    desc: 'Learn about FSK Genesis, our engineering tenets, lab infrastructure, and why we build physical prototypes, mini & major projects, and research publications for Students, Scholars, and Startups.',
+    title: 'About FSK Prototyping Services | Engineering R&D Lab',
+    desc: 'Meet FSK Prototyping Services: our engineering lab building hardware prototypes, mini & major projects, and research publications.',
     canonical: 'https://fskps.tech/about/'
   },
   {
     path: '/services',
     pageId: 'services',
-    title: 'Services & Proven Work | Hardware Prototypes, Mini/Major Projects & Thesis Writing',
-    desc: 'Explore turnkey engineering services: paid hardware prototyping, IEEE mini & major projects, custom PCB fabrication, and Scopus/SCI research paper and thesis writing.',
+    title: 'Services: Prototypes, Mini/Major Projects & Thesis',
+    desc: 'Turnkey paid hardware prototyping, IEEE mini & major projects, custom PCBs, and Scopus/SCI research paper and thesis writing services.',
     canonical: 'https://fskps.tech/services/'
   },
   {
     path: '/contact',
     pageId: 'contact',
-    title: 'Project Intake & Feasibility Review (<2 Hours) | FSK Prototyping Services',
-    desc: 'Submit your base paper title, mini/major project topic, thesis requirement, or startup MVP. Receive a fixed BOM quote and engineering feasibility review within 2 hours.',
+    title: 'Project Intake & Quote (<2 Hours) | FSK Prototyping',
+    desc: 'Submit your mini/major project topic, base paper, thesis requirement, or startup MVP for a fixed BOM quote and review within 2 hours.',
     canonical: 'https://fskps.tech/contact/'
   }
 ];

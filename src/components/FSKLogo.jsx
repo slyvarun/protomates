@@ -22,6 +22,8 @@ export default function FSKLogo({ compact = false, size = 'default', showTagline
       <img
         src={getAssetUrl('fsk_emblem.png')}
         alt="FSK Emblem"
+        width={Math.round(emblemHeight * (524 / 724))}
+        height={emblemHeight}
         onError={(e) => {
           if (!e.currentTarget.dataset.retried) {
             e.currentTarget.dataset.retried = '1';

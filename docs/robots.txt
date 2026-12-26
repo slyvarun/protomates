@@ -1,8 +1,42 @@
-# robots.txt for FSK Prototyping Services
+# robots.txt for FSK Prototyping Services (https://fskps.tech/)
+# Allow all search engines and AI search crawlers for maximum visibility
+
 User-agent: *
 Allow: /
 Disallow: /scratch/
 Disallow: /temp/
+Disallow: /dist-ssr/
 
-# Sitemaps
+# Search Engine Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI Search & Answer Engine Crawlers (allow citations & discovery)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Sitemaps & Machine-Readable Guides
 Sitemap: https://fskps.tech/sitemap.xml
+# LLMs guide: https://fskps.tech/llms.txt
+# Extended LLMs guide: https://fskps.tech/llms-full.txt

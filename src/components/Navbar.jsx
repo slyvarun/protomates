@@ -115,16 +115,22 @@ export default function Navbar({
             >
               {navItems.map((item) => {
                 const isActive = activePage === item.id;
+                const href = item.id === 'home' ? '/' : `/${item.id}/`;
                 return (
                   <li key={item.id}>
-                    <button
-                      onClick={() => handleNavClick(item.id)}
+                    <a
+                      href={href}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        handleNavClick(item.id);
+                      }}
                       style={{
                         background: isActive ? 'rgba(255, 255, 255, 0.95)' : 'transparent',
                         border: isActive ? '1px solid rgba(1, 42, 45,  0.14)' : '1px solid transparent',
                         borderRadius: '999px',
                         padding: '8px 18px',
                         cursor: 'pointer',
+                        textDecoration: 'none',
                         fontFamily: 'var(--font-body)',
                         fontSize: '0.84rem',
                         fontWeight: isActive ? 700 : 500,
@@ -160,7 +166,7 @@ export default function Navbar({
                         />
                       )}
                       <span>{item.label}</span>
-                    </button>
+                    </a>
                   </li>
                 );
               })}
@@ -226,10 +232,15 @@ export default function Navbar({
             </div>
             {navItems.map((item) => {
               const isActive = activePage === item.id;
+              const href = item.id === 'home' ? '/' : `/${item.id}/`;
               return (
-                <button
+                <a
                   key={item.id}
-                  onClick={() => handleNavClick(item.id)}
+                  href={href}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick(item.id);
+                  }}
                   style={{
                     background: isActive ? 'rgba(255, 255, 255, 0.95)' : 'rgba(255, 255, 255, 0.65)',
                     backdropFilter: 'blur(16px)',
@@ -238,6 +249,7 @@ export default function Navbar({
                     borderRadius: '12px',
                     padding: '16px 20px',
                     textAlign: 'left',
+                    textDecoration: 'none',
                     fontFamily: 'var(--font-display)',
                     fontSize: '1.15rem',
                     fontWeight: 600,
@@ -250,7 +262,7 @@ export default function Navbar({
                   }}
                 >
                   <span>{item.label}</span>
-                </button>
+                </a>
               );
             })}
           </div>

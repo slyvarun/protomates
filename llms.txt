@@ -1,0 +1,21 @@
+# FSK Prototyping Services
+
+> Integrated engineering R&D laboratory delivering turnkey hardware prototypes, paid mini and major projects, custom PCBs, and publication-ready thesis and research paper writing for students, scholars, and startups.
+
+## Key Pages
+
+- [Home](https://fskps.tech/): Overview of FSK Prototyping Services and our three engineering tracks (Students, Scholars & PhDs, Startup Founders).
+- [About Us](https://fskps.tech/about/): Our engineering lab genesis, tenets, infrastructure, and quality standards.
+- [Services & Proven Work](https://fskps.tech/services/): Hardware prototyping services, IEEE mini & major projects, custom PCB fabrication, research paper writing, thesis writing, and prototype showcase.
+- [Contact & Project Intake](https://fskps.tech/contact/): Submit a project topic, base paper, thesis requirement, or startup MVP for a feasibility review and fixed BOM quote within 2 hours.
+
+## Core Services
+
+- **Academic Projects (Students):** Paid mini projects and final-year major projects (B.Tech / M.Tech / Diploma) with working physical hardware, source code, schematics, 80-120 page thesis reports, PPTs, and 1-on-1 viva defense preparation.
+- **Research & Scholar Support:** Research paper writing, PhD and master's thesis writing, Scopus/SCI journal LaTeX formatting, MATLAB/Simulink/Python simulations, and experimental HIL testbeds.
+- **Startup Hardware Prototyping:** Rapid MVP prototyping, multi-layer PCB design and assembly, embedded firmware (ESP32, STM32, Arduino, Raspberry Pi), 3D CAD enclosures, and full IP transfer.
+
+## Contact
+
+- Email: consultant.fsk@gmail.com
+- LinkedIn: https://linkedin.com/company/fskprototypingservices

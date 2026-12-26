@@ -95,27 +95,35 @@ export default function Hero({ onNavigate }) {
             marginBottom: isMobile ? '20px' : '40px'
           }}
         >
-          <button
-            onClick={() => (onNavigate ? onNavigate('contact') : (window.location.href = '/contact/'))}
+          <a
+            href="/contact/"
+            onClick={(e) => {
+              e.preventDefault();
+              if (onNavigate) onNavigate('contact');
+              else window.location.href = '/contact/';
+            }}
             className="btn-primary"
             style={{
               cursor: 'pointer',
+              textDecoration: 'none',
               padding: isMobile ? '12px 22px' : '14px 28px',
               fontSize: isMobile ? '0.85rem' : '0.92rem',
               fontWeight: 700
             }}
           >
             Initiate Project Intake
-          </button>
-          <button
-            onClick={() =>
-              onNavigate
-                ? onNavigate('services', { scrollToSection: 'work-gallery' })
-                : (window.location.href = '/services/')
-            }
+          </a>
+          <a
+            href="/services/"
+            onClick={(e) => {
+              e.preventDefault();
+              if (onNavigate) onNavigate('services', { scrollToSection: 'work-gallery' });
+              else window.location.href = '/services/';
+            }}
             className="btn-ghost"
             style={{
               cursor: 'pointer',
+              textDecoration: 'none',
               border: '1px solid rgba(67, 83, 85, 0.25)',
               color: '#012A2D',
               padding: isMobile ? '12px 20px' : '14px 24px',
@@ -124,7 +132,7 @@ export default function Hero({ onNavigate }) {
             }}
           >
             Explore Our Proven Work
-          </button>
+          </a>
         </div>
 
         {/* Three Direct Track Selector Modules */}

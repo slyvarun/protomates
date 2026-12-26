@@ -33,11 +33,13 @@ async function runPrerender() {
 
     const appHtml = render(pageId)
 
-    // Replace root container with prerendered app markup
-    let html = rawTemplate.replace(
-      /<div id="root"><\/div>/,
-      `<div id="root">${appHtml}</div>`
-    )
+    // Replace root container cleanly (works whether #root is empty or already prerendered)
+    const rootStart = rawTemplate.indexOf('<div id="root">')
+    const bodyEnd = rawTemplate.lastIndexOf('</body>')
+    let html =
+      rootStart !== -1 && bodyEnd !== -1
+        ? rawTemplate.slice(0, rootStart) + `<div id="root">${appHtml}</div>\n` + rawTemplate.slice(bodyEnd)
+        : rawTemplate.replace(/<div id="root"><\/div>/, `<div id="root">${appHtml}</div>`)
 
     // Update <title>
     html = html.replace(/<title>.*?<\/title>/i, `<title>${route.title}</title>`)
@@ -140,10 +142,12 @@ async function runPrerender() {
   // Also prerender custom 404 page with prerendered app
   console.log(`  ⚡ Prerendering fallback 404 page...`)
   const notFoundHtml = render('404')
-  let html404 = rawTemplate.replace(
-    /<div id="root"><\/div>/,
-    `<div id="root">${notFoundHtml}</div>`
-  )
+  const rootStart404 = rawTemplate.indexOf('<div id="root">')
+  const bodyEnd404 = rawTemplate.lastIndexOf('</body>')
+  let html404 =
+    rootStart404 !== -1 && bodyEnd404 !== -1
+      ? rawTemplate.slice(0, rootStart404) + `<div id="root">${notFoundHtml}</div>\n` + rawTemplate.slice(bodyEnd404)
+      : rawTemplate.replace(/<div id="root"><\/div>/, `<div id="root">${notFoundHtml}</div>`)
   html404 = html404.replace(/<title>.*?<\/title>/i, `<title>404 - Resource Not Found | FSK Prototyping Services</title>`)
   const out404 = path.resolve(distDir, '404.html')
   fs.writeFileSync(out404, html404, 'utf-8')

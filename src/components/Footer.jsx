@@ -179,12 +179,15 @@ export default function Footer({ onNavigate }) {
                 { id: 'services', label: 'Hardware Services & Portfolio' },
                 { id: 'contact', label: 'Start Project Intake' }
               ].map((link) => (
-                <button
+                <a
                   key={link.id}
-                  onClick={() => handleNav(link.id)}
+                  href={link.id === 'home' ? '/' : `/${link.id}/`}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNav(link.id);
+                  }}
                   style={{
-                    background: 'none',
-                    border: 'none',
+                    textDecoration: 'none',
                     textAlign: 'left',
                     color: '#64748b',
                     fontSize: '0.88rem',
@@ -196,7 +199,7 @@ export default function Footer({ onNavigate }) {
                   onMouseLeave={(e) => (e.currentTarget.style.color = '#64748b')}
                 >
                   {link.label}
-                </button>
+                </a>
               ))}
             </div>
           </div>
@@ -222,14 +225,19 @@ export default function Footer({ onNavigate }) {
             </p>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
-              <button
-                onClick={() => handleNav('contact')}
+              <a
+                href="/contact/"
+                onClick={(e) => {
+                  e.preventDefault();
+                  handleNav('contact');
+                }}
                 className="btn-primary"
                 style={{
                   padding: '11px 18px',
                   fontSize: '0.82rem',
                   fontWeight: 700,
                   cursor: 'pointer',
+                  textDecoration: 'none',
                   display: 'inline-flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -239,7 +247,7 @@ export default function Footer({ onNavigate }) {
               >
                 <span>Start Project Intake &amp; 1-on-1 Meet</span>
                 <Send size={14} />
-              </button>
+              </a>
 
               <a
                 href="mailto:consultant.fsk@gmail.com"

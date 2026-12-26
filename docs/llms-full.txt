@@ -1,0 +1,59 @@
+# FSK Prototyping Services — Extended Guide
+
+> FSK Prototyping Services (https://fskps.tech/) is an integrated R&D engineering laboratory offering paid hardware prototyping services, academic project building (mini projects and major projects), research paper writing, and thesis writing for students, doctoral scholars, and startup founders.
+
+## Official Links
+
+- Home: https://fskps.tech/
+- About Us: https://fskps.tech/about/
+- Services & Proven Work: https://fskps.tech/services/
+- Contact & Project Intake: https://fskps.tech/contact/
+- Sitemap: https://fskps.tech/sitemap.xml
+- Concise guide: https://fskps.tech/llms.txt
+
+## 1. Prototyping Services & Custom Hardware Building
+
+FSK provides turnkey hardware prototyping services taking ideas from schematic to physical working hardware:
+- Custom double-layer and multi-layer PCB design, Gerber files, and SMT assembly
+- Embedded systems & firmware development (ESP32, STM32, Arduino, Raspberry Pi, Jetson)
+- IoT sensor networks, LoRaWAN, MQTT, BLE, and real-time cloud dashboards
+- Edge AI & computer vision hardware integration
+- 3D CAD enclosure design and commercial startup MVP development with full IP transfer
+
+## 2. Project Building (Mini Projects & Major Projects)
+
+Paid end-to-end engineering project building for B.Tech, BE, M.Tech, MS, and Diploma students:
+- Working physical mini projects and final-year major projects
+- IEEE base paper implementation and hardware replication
+- Clean, commented source code, circuit schematics, and wiring diagrams
+- 80–120+ page university-compliant project reports, synopses, and seminar PPT decks
+- 1-on-1 viva defense coaching and line-by-line code walkthroughs
+
+## 3. Research, Research Paper Writing & Thesis Writing
+
+High-rigor research documentation and publication support for postgraduate students and PhD scholars:
+- Original research paper writing formatted strictly to IEEE, Springer, and Elsevier LaTeX guidelines
+- Master's and PhD thesis writing, dissertation documentation, literature reviews, and methodology chapters
+- Scopus and SCI journal manuscript preparation, high-resolution vector schematics, and reviewer rebuttal support
+- MATLAB, Simulink, ANSYS, ROS2, and Python/PyTorch simulations and experimental HIL testbeds
+- Plagiarism-verified authoring (< 10% similarity)
+
+## 4. Frequently Asked Questions
+
+### What prototyping services does FSK offer?
+FSK offers turnkey paid hardware prototyping services including custom PCB design, embedded firmware, IoT telemetry, edge AI integration, 3D CAD casing, and functional physical hardware demos.
+
+### Do you provide paid mini project and major project building?
+Yes. We build working mini projects and final-year major projects for engineering students with hardware, code, schematics, formatted project reports, PPTs, and viva defense coaching.
+
+### Do you help with research paper writing and thesis writing?
+Yes. Our postgraduate researchers assist with original research paper writing, PhD/master's thesis writing, LaTeX formatting, simulations, and Scopus/SCI journal submission preparation.
+
+### How fast is your review and quote process?
+Submit your project topic, base paper, thesis scope, or MVP requirements via https://fskps.tech/contact/ or email consultant.fsk@gmail.com to receive a feasibility review and fixed BOM quote in under 2 hours.
+
+## Contact
+
+- Email: consultant.fsk@gmail.com
+- LinkedIn: https://linkedin.com/company/fskprototypingservices
+- Response Time: Under 2 hours

@@ -6,6 +6,7 @@ import AboutUs from './pages/AboutUs';
 import ServicesWork from './pages/ServicesWork';
 import ContactUs from './pages/ContactUs';
 import NotFound from './pages/NotFound';
+import ServiceLandingPage from './pages/ServiceLandingPage';
 import Footer from './components/Footer';
 import ContactCookiePopup from './components/ContactCookiePopup';
 import FlowingBlurAura from './components/FlowingBlurAura';
@@ -18,6 +19,9 @@ function getPageFromPath() {
   const cleanPath = path.split('/').filter((p) => p && p !== 'protomates' && p !== 'fsk').join('/');
   const target = hash || cleanPath;
   if (!target || target === 'home' || target === 'index.html') return 'home';
+  if (target === 'hardware-prototyping-services' || target.includes('hardware-prototyping-services')) return 'hardware-prototyping-services';
+  if (target === 'mini-major-projects' || target.includes('mini-major-projects')) return 'mini-major-projects';
+  if (target === 'research-paper-thesis-writing' || target.includes('research-paper-thesis-writing')) return 'research-paper-thesis-writing';
   if (target.includes('about')) return 'about';
   if (target.includes('services') || target.includes('work') || target.includes('proven')) return 'services';
   if (target.includes('contact')) return 'contact';
@@ -68,20 +72,32 @@ export default function App({ initialPage = null }) {
   useEffect(() => {
     const SEO_CONFIG = {
       home: {
-        title: 'FSK Prototyping Services | Hardware Prototypes & Scientific Research',
-        desc: 'FSK builds physical working hardware, custom multi-layer PCBs, and publication-ready documentation for Students, Scholars, and Startup Founders.'
+        title: 'FSK Prototyping | Hardware, Projects & Research Papers',
+        desc: 'Paid hardware prototyping services, mini & major projects, custom PCBs, and thesis & research paper writing for students, scholars, and startups.'
       },
       about: {
-        title: 'About FSK Prototyping Services | Integrated Engineering R&D Lab',
-        desc: 'Learn about FSK Genesis, our engineering tenets, lab infrastructure, and why we support Academic Students, Doctoral Scholars, and Hardware Startups.'
+        title: 'About FSK Prototyping Services | Engineering R&D Lab',
+        desc: 'Meet FSK Prototyping Services: our engineering lab building hardware prototypes, mini & major projects, and research publications.'
       },
       services: {
-        title: 'Services & Our Proven Work Catalog | FSK | Turnkey Hardware & Documentation',
-        desc: 'Explore real hardware prototypes across IoT, Edge AI, and custom PCBs alongside specialized service tracks and deliverables comparison.'
+        title: 'Services: Prototypes, Mini/Major Projects & Thesis',
+        desc: 'Turnkey paid hardware prototyping, IEEE mini & major projects, custom PCBs, and Scopus/SCI research paper and thesis writing services.'
+      },
+      'hardware-prototyping-services': {
+        title: 'Hardware Prototyping Services | Custom PCB & MVP',
+        desc: 'Paid hardware prototyping services for startups and labs: custom multi-layer PCBs, embedded firmware, IoT telemetry, 3D CAD casing, and investor-ready MVPs.'
+      },
+      'mini-major-projects': {
+        title: 'Mini & Major Projects | Hardware, Code & Viva Prep',
+        desc: 'Paid mini project and final-year major project building for B.Tech, M.Tech & Diploma students. Working hardware, source code, report, PPT & viva coaching.'
+      },
+      'research-paper-thesis-writing': {
+        title: 'Research Paper & Thesis Writing | IEEE & Scopus',
+        desc: 'Original research paper writing, PhD & M.Tech thesis writing, LaTeX formatting, and MATLAB/Python simulations for IEEE, Springer, Elsevier & Scopus.'
       },
       contact: {
-        title: 'Project Intake & Engineering Feasibility Review | FSK (<2 Hours)',
-        desc: 'Submit your base paper title, project topic, or startup MVP requirements. Receive a fixed BOM quote and engineering feasibility review within 2 hours.'
+        title: 'Project Intake & Quote (<2 Hours) | FSK Prototyping',
+        desc: 'Submit your mini/major project topic, base paper, thesis requirement, or startup MVP for a fixed BOM quote and review within 2 hours.'
       },
       404: {
         title: '404 - Page Not Found | FSK Prototyping Services',
@@ -130,7 +146,13 @@ export default function App({ initialPage = null }) {
 
       {/* 2. GLASSMORPHIC FIXED HEADER NAVBAR */}
       <Navbar
-        activePage={currentPage}
+        activePage={
+          currentPage === 'hardware-prototyping-services' ||
+          currentPage === 'mini-major-projects' ||
+          currentPage === 'research-paper-thesis-writing'
+            ? 'services'
+            : currentPage
+        }
         onNavigate={handleNavigate}
       />
 
@@ -145,6 +167,11 @@ export default function App({ initialPage = null }) {
           {currentPage === 'about' && <AboutUs onNavigate={handleNavigate} />}
           {currentPage === 'services' && (
             <ServicesWork onNavigate={handleNavigate} {...pageProps} />
+          )}
+          {(currentPage === 'hardware-prototyping-services' ||
+            currentPage === 'mini-major-projects' ||
+            currentPage === 'research-paper-thesis-writing') && (
+            <ServiceLandingPage pageId={currentPage} onNavigate={handleNavigate} />
           )}
           {currentPage === 'contact' && (
             <ContactUs initialAudience={pageProps.audience} {...pageProps} />

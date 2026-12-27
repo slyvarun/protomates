@@ -7,6 +7,9 @@
 - Home: https://www.fskps.tech/
 - About Us: https://www.fskps.tech/about/
 - Services & Proven Work: https://www.fskps.tech/services/
+- Hardware Prototyping Services: https://www.fskps.tech/hardware-prototyping-services/
+- Mini & Major Projects: https://www.fskps.tech/mini-major-projects/
+- Research Paper & Thesis Writing: https://www.fskps.tech/research-paper-thesis-writing/
 - Contact & Project Intake: https://www.fskps.tech/contact/
 - Sitemap: https://www.fskps.tech/sitemap.xml
 - Concise guide: https://www.fskps.tech/llms.txt

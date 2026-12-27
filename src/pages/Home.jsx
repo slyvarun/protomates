@@ -6,29 +6,33 @@ const CORE_SERVICES = [
     code: '01',
     title: 'Hardware Prototyping Services',
     desc: 'Paid turnkey prototyping services for startups, labs, and innovators. We build working physical hardware, custom multi-layer PCBs, embedded firmware (ESP32, STM32, Arduino, Raspberry Pi), IoT systems, and 3D CAD enclosures ready for live demos.',
-    href: '/services/',
+    href: '/hardware-prototyping-services/',
+    pageId: 'hardware-prototyping-services',
     cta: 'Explore Prototyping Services'
   },
   {
     code: '02',
     title: 'Project Building (Mini & Major Projects)',
     desc: 'End-to-end project building for B.Tech, BE, M.Tech, and Diploma students. Every mini project and final-year major project includes working hardware, clean source code, circuit schematics, formatted reports, PPT slides, and 1-on-1 viva defense prep.',
-    href: '/services/',
-    cta: 'View Project Catalog'
+    href: '/mini-major-projects/',
+    pageId: 'mini-major-projects',
+    cta: 'View Project Packages'
   },
   {
     code: '03',
     title: 'Research Paper Writing & Publication',
     desc: 'Original research paper writing tailored for IEEE, Springer, Elsevier, Scopus, and SCI journals. Our researchers handle literature synthesis, MATLAB/Python simulations, experimental testbeds, camera-ready LaTeX formatting, and reviewer rebuttals.',
-    href: '/services/',
+    href: '/research-paper-thesis-writing/',
+    pageId: 'research-paper-thesis-writing',
     cta: 'See Research Support'
   },
   {
     code: '04',
     title: 'Thesis Writing & Dissertation Docs',
     desc: 'Structured Master’s and PhD thesis writing assistance with clear methodology, verified results, vector diagrams, and university-compliant formatting. Delivered with plagiarism below 10% and full technical walkthroughs.',
-    href: '/contact/',
-    cta: 'Request Thesis Quote'
+    href: '/research-paper-thesis-writing/',
+    pageId: 'research-paper-thesis-writing',
+    cta: 'Explore Thesis Writing'
   }
 ];
 
@@ -90,7 +94,7 @@ export default function Home({ onNavigate }) {
             }}
           >
             {CORE_SERVICES.map((svc) => {
-              const targetPage = svc.href.includes('contact') ? 'contact' : 'services';
+              const targetPage = svc.pageId || 'services';
               return (
                 <article
                   key={svc.code}

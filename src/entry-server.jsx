@@ -25,6 +25,27 @@ export const routes = [
     canonical: 'https://www.fskps.tech/services/'
   },
   {
+    path: '/hardware-prototyping-services',
+    pageId: 'hardware-prototyping-services',
+    title: 'Hardware Prototyping Services | Custom PCB & MVP',
+    desc: 'Paid hardware prototyping services for startups and labs: custom multi-layer PCBs, embedded firmware, IoT telemetry, 3D CAD casing, and investor-ready MVPs.',
+    canonical: 'https://www.fskps.tech/hardware-prototyping-services/'
+  },
+  {
+    path: '/mini-major-projects',
+    pageId: 'mini-major-projects',
+    title: 'Mini & Major Projects | Hardware, Code & Viva Prep',
+    desc: 'Paid mini project and final-year major project building for B.Tech, M.Tech & Diploma students. Working hardware, source code, report, PPT & viva coaching.',
+    canonical: 'https://www.fskps.tech/mini-major-projects/'
+  },
+  {
+    path: '/research-paper-thesis-writing',
+    pageId: 'research-paper-thesis-writing',
+    title: 'Research Paper & Thesis Writing | IEEE & Scopus',
+    desc: 'Original research paper writing, PhD & M.Tech thesis writing, LaTeX formatting, and MATLAB/Python simulations for IEEE, Springer, Elsevier & Scopus.',
+    canonical: 'https://www.fskps.tech/research-paper-thesis-writing/'
+  },
+  {
     path: '/contact',
     pageId: 'contact',
     title: 'Project Intake & Quote (<2 Hours) | FSK Prototyping',

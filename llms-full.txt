@@ -1,4 +1,4 @@
-﻿# FSK Prototyping Services — Extended Guide
+# FSK Prototyping Services — Extended Guide
 
 > FSK Prototyping Services (https://www.fskps.tech/) is an integrated R&D engineering laboratory offering paid hardware prototyping services, academic project building (mini projects and major projects), research paper writing, and thesis writing for students, doctoral scholars, and startup founders.
 

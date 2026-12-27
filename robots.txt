@@ -1,4 +1,4 @@
-﻿# robots.txt for FSK Prototyping Services (https://www.fskps.tech/)
+# robots.txt for FSK Prototyping Services (https://www.fskps.tech/)
 # Allow all search engines and AI search crawlers for maximum visibility
 
 User-agent: *

@@ -48,6 +48,10 @@ export default function RoleIntakeForm({
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    if (!formData.institutionOrCompany.trim()) {
+      setErrorMessage('Please enter your Institute / College / Company name.');
+      return;
+    }
     setIsSubmitting(true);
     setErrorMessage('');
 
@@ -67,7 +71,7 @@ export default function RoleIntakeForm({
           "Client Name": formData.name,
           "WhatsApp / Phone": formData.phone,
           "Email Address": formData.email || 'Not provided',
-          "Institution / Company": formData.institutionOrCompany || 'Not provided',
+          "Institution / Company": formData.institutionOrCompany.trim(),
           "Key Requirements & Deadlines": formData.description || 'None specified'
         })
       });
@@ -374,6 +378,45 @@ export default function RoleIntakeForm({
                 />
               </div>
             </div>
+
+            <div style={{ marginTop: '10px' }}>
+              <input
+                id="intake-org"
+                type="text"
+                required
+                placeholder="Institute / College / Company Name *"
+                value={formData.institutionOrCompany}
+                onChange={(e) => {
+                  setFormData({ ...formData, institutionOrCompany: e.target.value });
+                  if (errorMessage) setErrorMessage('');
+                }}
+                style={{
+                  width: '100%',
+                  padding: '11px 12px',
+                  background: '#ffffff',
+                  border: '1px solid #cbd5e1',
+                  borderRadius: '8px',
+                  fontSize: '16px',
+                  color: 'var(--text-primary)',
+                  outline: 'none',
+                  boxSizing: 'border-box'
+                }}
+              />
+            </div>
+
+            {errorMessage && (
+              <div
+                role="alert"
+                style={{
+                  marginTop: '8px',
+                  fontSize: '0.82rem',
+                  fontWeight: 600,
+                  color: '#b91c1c'
+                }}
+              >
+                {errorMessage}
+              </div>
+            )}
           </div>
 
           {/* Collapsible / Optional Extra Info Toggle on Mobile */}
@@ -395,54 +438,28 @@ export default function RoleIntakeForm({
                 gap: '4px'
               }}
             >
-              <span>+ Add Email, College or Specific Notes (Optional)</span>
+              <span>+ Add Email or Specific Notes (Optional)</span>
             </button>
           ) : (
             <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', paddingTop: '4px' }}>
-              <div
+              <input
+                id="intake-email"
+                type="email"
+                placeholder="Email Address (Optional)"
+                value={formData.email}
+                onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                 style={{
-                  display: 'grid',
-                  gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 180px), 1fr))',
-                  gap: '10px'
+                  width: '100%',
+                  padding: '10px 12px',
+                  background: '#ffffff',
+                  border: '1px solid #cbd5e1',
+                  borderRadius: '8px',
+                  fontSize: '16px',
+                  color: 'var(--text-primary)',
+                  outline: 'none',
+                  boxSizing: 'border-box'
                 }}
-              >
-                <input
-                  id="intake-email"
-                  type="email"
-                  placeholder="Email Address (Optional)"
-                  value={formData.email}
-                  onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  style={{
-                    width: '100%',
-                    padding: '10px 12px',
-                    background: '#ffffff',
-                    border: '1px solid #cbd5e1',
-                    borderRadius: '8px',
-                    fontSize: '16px',
-                    color: 'var(--text-primary)',
-                    outline: 'none',
-                    boxSizing: 'border-box'
-                  }}
-                />
-                <input
-                  id="intake-org"
-                  type="text"
-                  placeholder="College / Venture (Optional)"
-                  value={formData.institutionOrCompany}
-                  onChange={(e) => setFormData({ ...formData, institutionOrCompany: e.target.value })}
-                  style={{
-                    width: '100%',
-                    padding: '10px 12px',
-                    background: '#ffffff',
-                    border: '1px solid #cbd5e1',
-                    borderRadius: '8px',
-                    fontSize: '16px',
-                    color: 'var(--text-primary)',
-                    outline: 'none',
-                    boxSizing: 'border-box'
-                  }}
-                />
-              </div>
+              />
 
               <textarea
                 id="intake-desc"
